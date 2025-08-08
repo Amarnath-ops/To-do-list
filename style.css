@@ -1,0 +1,122 @@
+*{
+  margin: 0;
+  padding:0;
+  font-family: 'Poppins',sans-serif;
+  box-sizing: border-box;
+}
+.container{
+  width:100%;
+  min-height: 100vh;
+  background: linear-gradient(50deg,rgb(32, 186, 125),rgb(158, 68, 143));
+  padding: 10px;
+}
+.todo-app{
+  width: 100%;
+  min-width: 540px;
+  background-color: rgb(201, 255, 245);
+  margin: 100px auto;
+  padding: 40px 30px 70px;
+  border-radius: 15px;
+  
+}
+.todo-app h2{
+  color: rgb(59, 157, 196);
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.todo-app h2 img{
+  width: 40px;
+  margin-left: 5 px;
+  margin-top: -10px;
+
+}
+.row{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgb(4, 79, 69);
+  border-radius: 36px;
+  padding: 5px;
+}
+#input-box{
+  flex: 1;
+  border: none;
+  outline: none;
+  background:transparent;
+  padding:0 20px;
+  color: antiquewhite;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 16px;
+
+}
+::placeholder{
+  color: aliceblue;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  font-weight: bold ;
+  font-size: 14px;
+  opacity: 0.5;
+}
+.add-btn{
+  border: none;
+  outline: none;
+  background-color:rgb(9, 117, 117);
+  padding:10px 50px;
+  color: rgb(255, 255, 255);
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 16px;
+  border-radius: 40px;
+  cursor: pointer;
+}
+#list-container li{
+  list-style: none;
+  user-select: none;
+  padding: 12px 8px 12px 50px;
+  cursor: pointer;
+  position: relative;
+}
+#list-container li::before{
+  content: '';
+  position: absolute;
+  height: 28px;
+  width: 28px;
+  border-radius:50%;
+  background-image: url(images/unchecked.png);
+  background-size: cover;
+  background-position: center;
+  left: 12px;
+  top: 8px;
+}
+#list-container li.checked{
+  color:#848484;
+  text-decoration:line-through;
+}
+#list-container li.checked::before{
+  background-image: url(images/checked.png);
+}
+#list-container li span{
+  position: absolute;
+  right: 0;
+  top: 5px;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  text-align: center;
+  font-size: 22px;
+  color: #555;
+  border-radius: 50%;
+}
+#list-container li span:hover{
+  background-color:#fb4566;
+}
+
+p{
+  color: #555;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  text-align: center;
+  opacity: 0.6;
+
+}
+
